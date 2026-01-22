@@ -1,0 +1,29 @@
+{
+  "summary": "Your CAPI health is decent (Level 6/10), but you are missing a critical opportunity with First-Party cookies.",
+  "insights": [
+    {
+      "id": 1,
+      "type": "OPPORTUNITY",
+      "severity": "HIGH",
+      "title": "Equip the 'li_fat_id' Weapon",
+      "description": "I analyzed your stream: only 8.5% of events contain 'li_fat_id', yet it has an 88% match success rate. If you implement the Insight Tag to auto-collect this, your score could jump to 80/100.",
+      "action": "View Implementation Guide"
+    },
+    {
+      "id": 2,
+      "type": "ANOMALY",
+      "severity": "MEDIUM",
+      "title": "Zapier Connection Lag",
+      "description": "Your '[Automated] Qualified Opportunities' conversion has an 8% match rate. This is 40% lower than your account average. This often happens when the Zapier trigger is delayed beyond 24 hours.",
+      "action": "Check Zapier Logs"
+    },
+    {
+      "id": 3,
+      "type": "INFO",
+      "severity": "LOW",
+      "title": "Email Hashing Looks Good",
+      "description": "Great job! Your email keys are properly SHA-256 hashed. No format errors detected in the last 30 days.",
+      "action": "Dismiss"
+    }
+  ]
+}

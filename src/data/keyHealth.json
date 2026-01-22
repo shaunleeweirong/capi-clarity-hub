@@ -1,0 +1,10 @@
+{
+  "streamedInput": [
+    { "key": "email", "percentage": 98.5 },
+    { "key": "li_fat_id", "percentage": 8.5 }
+  ],
+  "matchedOutput": [
+    { "key": "email", "percentage": 62.4 },
+    { "key": "li_fat_id", "percentage": 88.2 }
+  ]
+}

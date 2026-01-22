@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* LinkedIn Campaign Manager Design System */
+
+  /* Backgrounds */
+  --background: #F3F2EF;
+  --background-card: #FFFFFF;
+  --surface-tint: #F8FAFD;
+
+  /* Text Colors */
+  --foreground: #191919;
+  --text-secondary: #666666;
+  --text-muted: #8F8F8F;
+
+  /* LinkedIn Brand */
+  --linkedin-blue: #0A66C2;
+  --linkedin-blue-dark: #004182;
+  --linkedin-blue-light: #E8F3FC;
+
+  /* Status Colors */
+  --success-green: #057642;
+  --success-green-light: #E6F2ED;
+  --critical-red: #CC1016;
+  --critical-red-light: #FCEAE9;
+  --warning-yellow: #915907;
+  --warning-yellow-light: #FEF4E5;
+
+  /* Borders */
+  --border-color: #E0E0E0;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-card: var(--background-card);
+  --color-surface-tint: var(--surface-tint);
   --color-foreground: var(--foreground);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-linkedin-blue: var(--linkedin-blue);
+  --color-linkedin-blue-dark: var(--linkedin-blue-dark);
+  --color-linkedin-blue-light: var(--linkedin-blue-light);
+  --color-success-green: var(--success-green);
+  --color-success-green-light: var(--success-green-light);
+  --color-critical-red: var(--critical-red);
+  --color-critical-red-light: var(--critical-red-light);
+  --color-warning-yellow: var(--warning-yellow);
+  --color-warning-yellow-light: var(--warning-yellow-light);
+  --color-border: var(--border-color);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
 }

@@ -1,0 +1,11 @@
+{
+  "globalStats": {
+    "totalMatched": 8943,
+    "percentOutsideClickWindow": 1.2,
+    "percentOutsideViewWindow": 4.5
+  },
+  "distribution": [
+    { "label": "Within Window", "value": 8433, "color": "#10B981" },
+    { "label": ">7 Days Late", "value": 90, "color": "#EF4444" }
+  ]
+}

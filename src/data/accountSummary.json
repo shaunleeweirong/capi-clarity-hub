@@ -1,0 +1,23 @@
+{
+  "accountName": "Ashby, Inc.",
+  "advertiserId": "508833998",
+  "geoRegion": "NAMER",
+  "healthScore": 65,
+  "l30dSummary": {
+    "totalStreamed": 15420,
+    "totalMatched": 8943,
+    "globalMatchRate": 57.99,
+    "status": "Healthy"
+  },
+  "matchRateTrend": [
+    { "date": "2026-01-01", "matchRate": 51.2 },
+    { "date": "2026-01-08", "matchRate": 58.1 },
+    { "date": "2026-01-15", "matchRate": 54.9 },
+    { "date": "2026-01-22", "matchRate": 56.7 }
+  ],
+  "identifierPerformance": [
+    { "key": "email", "matchRate": 62.4, "status": "Healthy" },
+    { "key": "li_fat_id", "matchRate": 88.2, "status": "Healthy" },
+    { "key": "country_code", "matchRate": 25.0, "status": "Critical" }
+  ]
+}

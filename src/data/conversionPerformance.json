@@ -1,0 +1,22 @@
+[
+  {
+    "conversionId": "15676652",
+    "name": "Dreamdata Deal Closed-Won",
+    "partner": "Dreamdata",
+    "type": "LEAD",
+    "totalStreamed": 1204,
+    "totalMatched": 708,
+    "matchRate": 58.8,
+    "status": "Healthy"
+  },
+  {
+    "conversionId": "17564849",
+    "name": "[Automated] Qualified Opportunities (S2)",
+    "partner": "Zapier",
+    "type": "START_TRIAL",
+    "totalStreamed": 150,
+    "totalMatched": 12,
+    "matchRate": 8.0,
+    "status": "Critical"
+  }
+]

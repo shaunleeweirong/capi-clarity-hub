@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "LinkedIn - Active Customer",
+    "status": "Active",
+    "dataSource": null,
+    "category": "Other",
+    "adSetsSelected": 168,
+    "value": 0,
+    "date": "2025-03-17",
+    "signalHealth": {
+      "events": 216,
+      "eventsWoW": 3,
+      "matchRate": 45,
+      "matchRateWoW": -10,
+      "attributedAdSets": 1,
+      "lastSeen": "21m ago"
+    }
+  },
+  {
+    "id": "2",
+    "name": "LinkedIn - Active Opportunity",
+    "status": "Active",
+    "dataSource": null,
+    "category": "Other",
+    "adSetsSelected": 161,
+    "value": 0,
+    "date": "2025-03-17",
+    "signalHealth": {
+      "events": 892,
+      "eventsWoW": 12,
+      "matchRate": 52,
+      "matchRateWoW": 5,
+      "attributedAdSets": 3,
+      "lastSeen": "5m ago"
+    }
+  },
+  {
+    "id": "3",
+    "name": "LinkedIn - Marketing Qualified Lead",
+    "status": "Active",
+    "dataSource": null,
+    "category": "Other",
+    "adSetsSelected": 168,
+    "value": 0,
+    "date": "2025-03-17",
+    "signalHealth": {
+      "events": 1456,
+      "eventsWoW": 8,
+      "matchRate": 61,
+      "matchRateWoW": 2,
+      "attributedAdSets": 5,
+      "lastSeen": "2m ago"
+    }
+  },
+  {
+    "id": "4",
+    "name": "Demo Scheduled - Click Success - Every Campaign",
+    "status": "Active",
+    "dataSource": null,
+    "category": "Schedule",
+    "adSetsSelected": 145,
+    "value": 0,
+    "date": "2025-03-17",
+    "signalHealth": {
+      "events": 78,
+      "eventsWoW": -5,
+      "matchRate": 38,
+      "matchRateWoW": -15,
+      "attributedAdSets": 2,
+      "lastSeen": "45m ago"
+    }
+  }
+]
